@@ -1,9 +1,9 @@
 Little IoT Agent (liota) is an open source project, offering convenience for IoT solution developers in creating IoT Edge System data orchestration applications. Liota allows interaction with data-center components over any transport for any IoT edge system. It is easy-to-use and provides the enterprise-quality platform for interacting with IoT solutions.
 
-## Requirement:
+## Requirement
 Python 2.7.9
 
-## License:
+## License
 BSD 2-Clause
 
 ## The Basic Abstractions of Liota
@@ -32,7 +32,7 @@ following argument for initializing:
 set_properties(properties): instance method to set properties for the registered entity object
 ```
 
-### [EdgeSystems](https://github.com/vmware/liota/blob/master/liota/entities/edge_systems/edge_system.py) [& Devices](https://github.com/vmware/liota/blob/master/liota/entities/devices/device.py)
+### [EdgeSystems](https://github.com/vmware/liota/blob/master/liota/entities/edge_systems/edge_system.py) [& Devices](https://github.com/vmware/liota/blob/master/liota/entities/devices/device.py):
 The abstract subclasses of Entities, EdgeSystem and Device contains logic abstractions that are common to all edge system or connected devices. We expect, as concrete implementations are created over time that we'll see some common data and logic that we can move up into the abstract classes.
 
 **Note**: We recommend creating EdgeSystem Objects before creating DCCComms or DeviceComms objects.
