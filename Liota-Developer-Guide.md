@@ -35,6 +35,12 @@ set_properties(properties): instance method to set properties for the registered
 ### [EdgeSystems](https://github.com/vmware/liota/blob/master/liota/entities/edge_systems/edge_system.py) [& Devices](https://github.com/vmware/liota/blob/master/liota/entities/devices/device.py):
 The abstract subclasses of Entities, EdgeSystem and Device contains logic abstractions that are common to all edge system or connected devices. We expect, as concrete implementations are created over time that we'll see some common data and logic that we can move up into the abstract classes.
 
+```sh
+EdgeSystem: Abstract base class for all edge systems (Gateways), requires following argument for initializing:
+   name: EdgeSystem name
+   entity_id: Entity ID
+   entity_type: Entity type which is set to "EdgeSystem"
+```
 **Note**: We recommend creating EdgeSystem Objects before creating DCCComms or DeviceComms objects.
 
 ```sh
